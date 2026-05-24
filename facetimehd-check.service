@@ -1,0 +1,12 @@
+[Unit]
+Description=Rebuild facetimehd webcam driver if kernel was updated
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/palmita/Desktop/webcam-reinstall.sh
+RemainAfterExit=no
+
+[Install]
+WantedBy=multi-user.target
